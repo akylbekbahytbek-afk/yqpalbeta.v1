@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "doctorsManagement": "Doctors Management",
+    "patients": "Patients",
+    "newPrediction": "New Prediction",
+    "predictionHistory": "Prediction History",
+    "admin": "Admin"
+  },
+  "role": {
+    "director": "Director",
+    "doctor": "Doctor"
+  },
+  "languageSwitcher": "Language switcher"
+}

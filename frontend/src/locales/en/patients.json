@@ -1,0 +1,49 @@
+{
+  "pageTitle": "Patient Profiles",
+  "pageSubtitle": "Create and manage patient data for predictions",
+  "errors": {
+    "loadFailed": "Failed to load model patients",
+    "loadSchemaFailed": "Failed to load cancer schema",
+    "saveFailed": "Failed to save model patient",
+    "deleteFailed": "Failed to delete model patient"
+  },
+  "validation": {
+    "cancerTypeRequired": "Cancer type is required",
+    "numericField": "{{field}} must be numeric"
+  },
+  "success": {
+    "created": "Patient created successfully",
+    "updated": "Patient updated successfully",
+    "deleted": "Patient deleted successfully"
+  },
+  "form": {
+    "editPatient": "Edit Patient #{{id}}",
+    "createNewPatient": "Create New Patient",
+    "cancerType": "Cancer Type",
+    "fillDemoValues": "Fill Demo Values",
+    "clinicalData": "Clinical Data",
+    "immuneProfile": "Immune Profile (quanTIseq)",
+    "searchImmuneFeatures": "Search immune features...",
+    "geneMutations": "Gene Mutations (Binary)",
+    "searchGenes": "Search genes...",
+    "saving": "Saving...",
+    "updatePatient": "Update Patient",
+    "createPatient": "Create Patient",
+    "cancelEdit": "Cancel Edit"
+  },
+  "list": {
+    "title": "Patients ({{count}})",
+    "emptyMessage": "Create a patient to get started with predictions."
+  },
+  "table": {
+    "id": "ID",
+    "cancerType": "Cancer Type",
+    "age": "Age",
+    "stage": "Stage",
+    "created": "Created",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "confirmDelete": "Delete this patient?"
+}

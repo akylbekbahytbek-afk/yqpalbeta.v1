@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "dashboard": "Панель",
+    "doctorsManagement": "Управление врачами",
+    "patients": "Пациенты",
+    "newPrediction": "Новый прогноз",
+    "predictionHistory": "История прогнозов",
+    "admin": "Админ"
+  },
+  "role": {
+    "director": "Директор",
+    "doctor": "Врач"
+  },
+  "languageSwitcher": "Переключатель языка"
+}

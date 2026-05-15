@@ -1,0 +1,38 @@
+{
+  "pageTitle": "Doctors Management",
+  "pageSubtitle": "Create and manage your doctor team",
+  "errors": {
+    "loadFailed": "Failed to load doctors",
+    "createFailed": "Failed to create doctor"
+  },
+  "validation": {
+    "requiredFields": "Email, username, and password are required"
+  },
+  "actions": {
+    "create": "Create Doctor",
+    "createNew": "Create New Doctor",
+    "cancel": "Cancel",
+    "creating": "Creating..."
+  },
+  "fields": {
+    "email": "Email Address *",
+    "username": "Username *",
+    "password": "Password *",
+    "fullName": "Full Name",
+    "emailPlaceholder": "doctor@hospital.com",
+    "usernamePlaceholder": "doctor_username",
+    "passwordPlaceholder": "Enter a secure password",
+    "fullNamePlaceholder": "Dr. John Smith"
+  },
+  "list": {
+    "title": "Your Doctors ({{count}})",
+    "emptyMessage": "No doctors in your team yet. Click \"Create Doctor\" to add your first doctor."
+  },
+  "table": {
+    "name": "Name",
+    "email": "Email",
+    "username": "Username",
+    "joined": "Joined",
+    "notAvailable": "N/A"
+  }
+}

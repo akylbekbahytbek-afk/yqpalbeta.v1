@@ -1,0 +1,38 @@
+{
+  "pageTitle": "Управление врачами",
+  "pageSubtitle": "Создавайте и управляйте своей командой врачей",
+  "errors": {
+    "loadFailed": "Не удалось загрузить список врачей",
+    "createFailed": "Не удалось создать врача"
+  },
+  "validation": {
+    "requiredFields": "Необходимо указать email, имя пользователя и пароль"
+  },
+  "actions": {
+    "create": "Создать врача",
+    "createNew": "Создать нового врача",
+    "cancel": "Отмена",
+    "creating": "Создание..."
+  },
+  "fields": {
+    "email": "Адрес электронной почты *",
+    "username": "Имя пользователя *",
+    "password": "Пароль *",
+    "fullName": "Полное имя",
+    "emailPlaceholder": "doctor@hospital.com",
+    "usernamePlaceholder": "doctor_username",
+    "passwordPlaceholder": "Введите надежный пароль",
+    "fullNamePlaceholder": "Др. Джон Смит"
+  },
+  "list": {
+    "title": "Ваши врачи ({{count}})",
+    "emptyMessage": "В вашей команде пока нет врачей. Нажмите «Создать врача», чтобы добавить первого врача."
+  },
+  "table": {
+    "name": "Имя",
+    "email": "Email",
+    "username": "Имя пользователя",
+    "joined": "Дата добавления",
+    "notAvailable": "Н/Д"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "pageTitle": "Дәрігерлерді басқару",
+  "pageSubtitle": "Дәрігерлер тобыңызды құрыңыз және басқарыңыз",
+  "errors": {
+    "loadFailed": "Дәрігерлерді жүктеу мүмкін болмады",
+    "createFailed": "Дәрігерді құру мүмкін болмады"
+  },
+  "validation": {
+    "requiredFields": "Email, пайдаланушы аты және құпиясөз міндетті"
+  },
+  "actions": {
+    "create": "Дәрігер құру",
+    "createNew": "Жаңа дәрігер құру",
+    "cancel": "Бас тарту",
+    "creating": "Құрылуда..."
+  },
+  "fields": {
+    "email": "Электрондық пошта мекенжайы *",
+    "username": "Пайдаланушы аты *",
+    "password": "Құпиясөз *",
+    "fullName": "Толық аты-жөні",
+    "emailPlaceholder": "doctor@hospital.com",
+    "usernamePlaceholder": "doctor_username",
+    "passwordPlaceholder": "Қауіпсіз құпиясөз енгізіңіз",
+    "fullNamePlaceholder": "Др. Джон Смит"
+  },
+  "list": {
+    "title": "Сіздің дәрігерлеріңіз ({{count}})",
+    "emptyMessage": "Тобыңызда әзірге дәрігерлер жоқ. Алғашқы дәрігерді қосу үшін «Дәрігер құру» түймесін басыңыз."
+  },
+  "table": {
+    "name": "Аты",
+    "email": "Email",
+    "username": "Пайдаланушы аты",
+    "joined": "Қосылған күні",
+    "notAvailable": "Жоқ"
+  }
+}

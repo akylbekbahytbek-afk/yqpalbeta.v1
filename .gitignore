@@ -1,0 +1,52 @@
+# .gitignore
+
+# Frontend
+node_modules/
+dist/
+build/
+.env.local
+
+# Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.vscode/
+.idea/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
+app.log
+
+# ML
+ml/data/
+!ml/data/raw/
+!ml/data/raw/brca/
+!ml/data/raw/brca/*.tsv
+ml/artifacts/
+
+# IDE
+.DS_Store
+.vscode/
+*.swp
+*.swo
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+coverage/
+.vscode/
+.DS_Store
+test-results/
+.node

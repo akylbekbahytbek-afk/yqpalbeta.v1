@@ -1,0 +1,61 @@
+{
+  "pageTitle": "Әкімші бөлімі",
+  "pageSubtitle": "Тек әкімшіге арналған пайдаланушыларды басқару",
+  "errors": {
+    "loadUsers": "Пайдаланушыларды жүктеу мүмкін болмады",
+    "createDirector": "Директорды жасау мүмкін болмады",
+    "createDoctor": "Дәрігерді жасау мүмкін болмады",
+    "updateStatus": "Пайдаланушы мәртебесін жаңарту мүмкін болмады"
+  },
+  "directorForm": {
+    "title": "Директор тіркелгісін құру",
+    "submit": "Директор құру"
+  },
+  "doctorForm": {
+    "title": "Дәрігер тіркелгісін құру",
+    "submit": "Дәрігер құру",
+    "assignDirector": "Директорды тағайындау (міндетті емес)",
+    "noDirectorAssignment": "Директор тағайындалмаған"
+  },
+  "fields": {
+    "email": "Email",
+    "username": "Пайдаланушы аты",
+    "fullName": "Толық аты",
+    "temporaryPassword": "Уақытша құпиясөз",
+    "passwordHelper": "Кемінде 8 таңба"
+  },
+  "users": {
+    "title": "Пайдаланушылар",
+    "filterByRole": "Рөл бойынша сүзу",
+    "filterByStatus": "Мәртебе бойынша сүзу",
+    "applyFilters": "Сүзгілерді қолдану",
+    "reset": "Қалпына келтіру"
+  },
+  "roles": {
+    "doctor": "Дәрігер",
+    "director": "Директор",
+    "admin": "Әкімші"
+  },
+  "systemRoles": {
+    "admin": "Әкімші",
+    "none": "Жоқ"
+  },
+  "status": {
+    "active": "Белсенді",
+    "inactive": "Белсенді емес"
+  },
+  "actions": {
+    "activate": "Белсендіру",
+    "deactivate": "Өшіру"
+  },
+  "table": {
+    "id": "ID",
+    "email": "Email",
+    "username": "Пайдаланушы аты",
+    "userRole": "Пайдаланушы рөлі",
+    "systemRoles": "Жүйелік рөлдер",
+    "status": "Мәртебе",
+    "action": "Әрекет"
+  },
+  "creating": "Жасалуда..."
+}

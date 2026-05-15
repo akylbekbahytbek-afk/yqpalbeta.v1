@@ -1,0 +1,49 @@
+{
+  "pageTitle": "Профили пациентов",
+  "pageSubtitle": "Создавайте и управляйте данными пациентов для прогнозов",
+  "errors": {
+    "loadFailed": "Не удалось загрузить модельных пациентов",
+    "loadSchemaFailed": "Не удалось загрузить схему рака",
+    "saveFailed": "Не удалось сохранить модельного пациента",
+    "deleteFailed": "Не удалось удалить модельного пациента"
+  },
+  "validation": {
+    "cancerTypeRequired": "Тип рака обязателен",
+    "numericField": "{{field}} должно быть числом"
+  },
+  "success": {
+    "created": "Пациент успешно создан",
+    "updated": "Пациент успешно обновлен",
+    "deleted": "Пациент успешно удален"
+  },
+  "form": {
+    "editPatient": "Редактировать пациента #{{id}}",
+    "createNewPatient": "Создать пациента",
+    "cancerType": "Тип рака",
+    "fillDemoValues": "Заполнить демо-значения",
+    "clinicalData": "Клинические данные",
+    "immuneProfile": "Иммунный профиль (quanTIseq)",
+    "searchImmuneFeatures": "Поиск иммунных признаков...",
+    "geneMutations": "Генные мутации (бинарно)",
+    "searchGenes": "Поиск генов...",
+    "saving": "Сохранение...",
+    "updatePatient": "Обновить пациента",
+    "createPatient": "Создать пациента",
+    "cancelEdit": "Отменить редактирование"
+  },
+  "list": {
+    "title": "Пациенты ({{count}})",
+    "emptyMessage": "Создайте пациента, чтобы начать работу с прогнозами."
+  },
+  "table": {
+    "id": "ID",
+    "cancerType": "Тип рака",
+    "age": "Возраст",
+    "stage": "Стадия",
+    "created": "Создан",
+    "actions": "Действия",
+    "edit": "Изменить",
+    "delete": "Удалить"
+  },
+  "confirmDelete": "Удалить этого пациента?"
+}

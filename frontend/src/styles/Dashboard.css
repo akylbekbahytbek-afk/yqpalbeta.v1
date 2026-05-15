@@ -1,0 +1,195 @@
+/* Welcome Section */
+.dashboard-welcome {
+  margin-bottom: var(--spacing-lg);
+  padding: 0;
+}
+
+.dashboard-welcome h1 {
+  color: var(--text-primary);
+  font-size: var(--text-3xl);
+  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--spacing-sm) 0;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-welcome p {
+  color: var(--text-tertiary);
+  font-size: var(--text-lg);
+  margin: 0;
+  font-weight: var(--font-weight-medium);
+}
+
+/* Stats Container */
+.dashboard-stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+/* Charts Container */
+.dashboard-charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+/* Stat Cards */
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  box-shadow: var(--card-shadow);
+  transition: all var(--transition-base);
+}
+
+.stat-card:hover {
+  box-shadow: var(--card-shadow-hover);
+  border-color: var(--border-color-dark);
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-label {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.stat-value {
+  color: var(--text-primary);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.5px;
+}
+
+/* Predictions Table */
+.predictions-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+}
+
+.predictions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.predictions-table thead th {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: var(--font-weight-semibold);
+  padding: var(--spacing-md);
+  text-align: left;
+  border-bottom: 2px solid var(--border-color);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.predictions-table tbody td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--border-color-light);
+  color: var(--text-secondary);
+}
+
+.predictions-table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.predictions-table tbody tr:hover {
+  background-color: var(--bg-subtle);
+}
+
+.predictions-table tbody tr.row-even {
+  background-color: var(--bg-primary);
+}
+
+.predictions-table tbody tr.row-odd {
+  background-color: var(--bg-secondary);
+}
+
+.therapy-cell {
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.response-cell {
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary);
+  text-align: center;
+}
+
+.date-cell {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+}
+
+/* Empty State */
+.dashboard-empty-state {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  text-align: center;
+  border: 1px dashed var(--border-color-dark);
+  color: var(--text-tertiary);
+}
+
+.dashboard-empty-state p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--line-height-normal);
+}
+
+/* Dashboard Card Titles */
+.card h2 {
+  color: var(--text-primary);
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--spacing-lg) 0;
+  letter-spacing: -0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: var(--text-2xl);
+  }
+
+  .stat-card {
+    padding: var(--spacing-lg);
+  }
+
+  .stat-value {
+    font-size: var(--text-3xl);
+  }
+
+  .predictions-table {
+    font-size: var(--text-xs);
+  }
+
+  .predictions-table thead th,
+  .predictions-table tbody td {
+    padding: var(--spacing-sm);
+  }
+}

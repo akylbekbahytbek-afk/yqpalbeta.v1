@@ -1,0 +1,62 @@
+{
+  "doctor": {
+    "title": "Doctor Dashboard",
+    "subtitle": "Your clinical activity and predictions overview",
+    "stats": {
+      "myPatients": "My Patients",
+      "predictionsMade": "Predictions Made",
+      "thisWeek": "This Week"
+    },
+    "charts": {
+      "patientsByCancerType": "Patients by Cancer Type",
+      "predictions": "Predictions",
+      "patientDistribution": "Patient Distribution",
+      "predictionsOverTime": "Predictions Over Time"
+    },
+    "recentPredictions": "Recent Predictions",
+    "emptyRecentPredictions": "No predictions yet. Create a patient and run a prediction to see results here.",
+    "errors": {
+      "loadFailed": "Failed to load doctor dashboard"
+    }
+  },
+  "director": {
+    "title": "Director Dashboard",
+    "subtitle": "Team performance and clinical activity overview",
+    "stats": {
+      "totalDoctors": "Total Doctors",
+      "totalPatients": "Total Patients",
+      "totalPredictions": "Total Predictions"
+    },
+    "charts": {
+      "patientsByCancerType": "Patients by Cancer Type",
+      "predictionsMade": "Predictions Made",
+      "predictions": "Predictions",
+      "patientDistribution": "Patient Distribution",
+      "predictionsByDoctor": "Predictions by Doctor",
+      "predictionsOverTime": "Predictions Over Time"
+    },
+    "activitySummary": "Doctor Activity Summary",
+    "emptyDoctors": "No doctors on your team yet. Go to Doctors Management to create your first doctor account.",
+    "errors": {
+      "loadFailed": "Failed to load director dashboard"
+    }
+  },
+  "table": {
+    "patient": "Patient",
+    "therapy": "Therapy",
+    "status": "Status",
+    "response": "Response",
+    "date": "Date",
+    "doctorName": "Doctor Name",
+    "patients": "Patients",
+    "predictions": "Predictions",
+    "joined": "Joined",
+    "notAvailable": "N/A"
+  },
+  "status": {
+    "done": "Done",
+    "running": "Running",
+    "failed": "Failed",
+    "unknown": "Unknown"
+  }
+}

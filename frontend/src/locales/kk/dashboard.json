@@ -1,0 +1,62 @@
+{
+  "doctor": {
+    "title": "Дәрігер панелі",
+    "subtitle": "Клиникалық белсенділігіңіз бен болжамдарыңызға шолу",
+    "stats": {
+      "myPatients": "Менің пациенттерім",
+      "predictionsMade": "Жасалған болжамдар",
+      "thisWeek": "Осы апта"
+    },
+    "charts": {
+      "patientsByCancerType": "Қатерлі ісік түрі бойынша пациенттер",
+      "predictions": "Болжамдар",
+      "patientDistribution": "Пациенттер бөлінісі",
+      "predictionsOverTime": "Уақыт бойынша болжамдар"
+    },
+    "recentPredictions": "Соңғы болжамдар",
+    "emptyRecentPredictions": "Әзірге болжамдар жоқ. Нәтижелерді көру үшін пациентті жасап, болжамды іске қосыңыз.",
+    "errors": {
+      "loadFailed": "Дәрігер панелін жүктеу мүмкін болмады"
+    }
+  },
+  "director": {
+    "title": "Директор панелі",
+    "subtitle": "Команда өнімділігі мен клиникалық белсенділікке шолу",
+    "stats": {
+      "totalDoctors": "Дәрігерлер саны",
+      "totalPatients": "Пациенттер саны",
+      "totalPredictions": "Болжамдар саны"
+    },
+    "charts": {
+      "patientsByCancerType": "Қатерлі ісік түрі бойынша пациенттер",
+      "predictionsMade": "Жасалған болжамдар",
+      "predictions": "Болжамдар",
+      "patientDistribution": "Пациенттер бөлінісі",
+      "predictionsByDoctor": "Дәрігер бойынша болжамдар",
+      "predictionsOverTime": "Уақыт бойынша болжамдар"
+    },
+    "activitySummary": "Дәрігерлер белсенділігінің қорытындысы",
+    "emptyDoctors": "Командаңызда әлі дәрігерлер жоқ. Алғашқы дәрігер тіркелгісін жасау үшін дәрігерлерді басқару бетіне өтіңіз.",
+    "errors": {
+      "loadFailed": "Директор панелін жүктеу мүмкін болмады"
+    }
+  },
+  "table": {
+    "patient": "Пациент",
+    "therapy": "Терапия",
+    "status": "Мәртебе",
+    "response": "Жауап",
+    "date": "Күні",
+    "doctorName": "Дәрігер аты",
+    "patients": "Пациенттер",
+    "predictions": "Болжамдар",
+    "joined": "Қосылды",
+    "notAvailable": "Жоқ"
+  },
+  "status": {
+    "done": "Аяқталды",
+    "running": "Орындалуда",
+    "failed": "Қате",
+    "unknown": "Белгісіз"
+  }
+}

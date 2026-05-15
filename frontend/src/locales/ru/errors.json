@@ -1,0 +1,12 @@
+{
+  "genericTitle": "Ошибка",
+  "genericMessage": "Произошла ошибка",
+  "requestFailed": "Запрос не выполнен",
+  "forbiddenTitle": "403 - Доступ запрещен",
+  "forbiddenMessage": "Недостаточно прав",
+  "status": "Статус",
+  "requestId": "Request ID",
+  "notFoundTitle": "404 - Страница не найдена",
+  "notFoundMessage": "Извините, страница, которую вы ищете, не существует.",
+  "returnToDashboard": "Вернуться на панель"
+}

@@ -1,0 +1,15 @@
+{
+  "nav": {
+    "dashboard": "Басқару панелі",
+    "doctorsManagement": "Дәрігерлерді басқару",
+    "patients": "Пациенттер",
+    "newPrediction": "Жаңа болжам",
+    "predictionHistory": "Болжамдар тарихы",
+    "admin": "Әкімші"
+  },
+  "role": {
+    "director": "Директор",
+    "doctor": "Дәрігер"
+  },
+  "languageSwitcher": "Тіл ауыстырғышы"
+}

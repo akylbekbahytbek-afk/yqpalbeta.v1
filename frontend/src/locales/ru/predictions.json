@@ -1,0 +1,79 @@
+{
+  "run": {
+    "pageTitle": "Запуск прогнозов",
+    "pageSubtitle": "Выберите пациента и сгенерируйте прогнозы",
+    "viewHistory": "Посмотреть историю",
+    "errors": {
+      "loadFailed": "Не удалось загрузить страницу прогнозов",
+      "predictionFailed": "Не удалось выполнить прогноз"
+    },
+    "validation": {
+      "selectPatient": "Пожалуйста, выберите пациента"
+    },
+    "emptyPatients": "Сначала создайте профиль пациента перед запуском прогнозов.",
+    "setupTitle": "Настройка прогноза",
+    "selectPatient": "Выберите пациента",
+    "patientOption": "Пациент #{{id}} | {{cancerType}} | Возраст {{age}} | Стадия {{stage}}",
+    "availableTherapies": "Доступные терапии",
+    "runningMessage": "Выполняется прогноз...",
+    "runningButton": "Выполнение...",
+    "submitButton": "Запустить прогноз",
+    "resultsTitle": "Результаты прогноза",
+    "predictionId": "ID прогноза",
+    "modelVersion": "Версия модели",
+    "cancerType": "Тип рака",
+    "therapyRecommendations": "Рекомендации по терапии"
+  },
+  "details": {
+    "pageTitle": "Детали прогноза",
+    "pageSubtitle": "Просмотр подробных результатов прогноза",
+    "backToHistory": "Назад к истории",
+    "errors": {
+      "invalidId": "Некорректный ID прогноза",
+      "loadFailed": "Не удалось загрузить детали прогноза",
+      "generateFailed": "Не удалось сгенерировать рекомендации",
+      "generateTitle": "Ошибка генерации рекомендаций"
+    },
+    "metadataTitle": "Метаданные прогноза",
+    "therapyResults": "Результаты терапии",
+    "predictionId": "ID прогноза",
+    "patient": "Пациент",
+    "cancerType": "Тип рака",
+    "modelVersion": "Версия модели",
+    "created": "Создан",
+    "recommendationsTitle": "AI-рекомендации",
+    "generating": "Генерация...",
+    "generateButton": "Сгенерировать рекомендации",
+    "emptyRecommendationsTitle": "Рекомендаций пока нет",
+    "emptyRecommendationsMessage": "Нажмите «Сгенерировать рекомендации», чтобы получить поддерживающие рекомендации от ИИ",
+    "sections": {
+      "nutrition": "Питание",
+      "lifestyle": "Образ жизни",
+      "monitoring": "Мониторинг"
+    },
+    "disclaimerFallback": "Только поддерживающие рекомендации - проконсультируйтесь с лечащим врачом."
+  },
+  "history": {
+    "pageTitle": "История прогнозов",
+    "pageSubtitle": "Просматривайте все прогнозы и их результаты",
+    "filterByTherapy": "Фильтр по терапии",
+    "allTherapies": "Все терапии",
+    "emptyTitle": "Прогнозов нет",
+    "emptyMessage": "По выбранным фильтрам прогнозы не найдены.",
+    "errors": {
+      "loadFailed": "Не удалось загрузить историю прогнозов"
+    },
+    "table": {
+      "id": "ID",
+      "date": "Дата",
+      "patient": "Пациент",
+      "therapy": "Терапия",
+      "therapies": "Терапии",
+      "topResult": "Лучший результат",
+      "responseProbability": "Вероятность ответа",
+      "action": "Действие",
+      "view": "Открыть",
+      "notAvailable": "Н/Д"
+    }
+  }
+}

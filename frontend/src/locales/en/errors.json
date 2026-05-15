@@ -1,0 +1,12 @@
+{
+  "genericTitle": "Error",
+  "genericMessage": "An error occurred",
+  "requestFailed": "Request failed",
+  "forbiddenTitle": "403 - Forbidden",
+  "forbiddenMessage": "Insufficient permissions",
+  "status": "Status",
+  "requestId": "Request ID",
+  "notFoundTitle": "404 - Page Not Found",
+  "notFoundMessage": "Sorry, the page you're looking for doesn't exist.",
+  "returnToDashboard": "Return to Dashboard"
+}

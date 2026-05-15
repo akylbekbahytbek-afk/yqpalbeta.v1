@@ -1,0 +1,79 @@
+{
+  "run": {
+    "pageTitle": "Run Predictions",
+    "pageSubtitle": "Select a patient and generate predictions",
+    "viewHistory": "View History",
+    "errors": {
+      "loadFailed": "Failed to load prediction page",
+      "predictionFailed": "Prediction failed"
+    },
+    "validation": {
+      "selectPatient": "Please select a patient"
+    },
+    "emptyPatients": "Create a patient profile first before running predictions.",
+    "setupTitle": "Prediction Setup",
+    "selectPatient": "Select Patient",
+    "patientOption": "Patient #{{id}} | {{cancerType}} | Age {{age}} | Stage {{stage}}",
+    "availableTherapies": "Available Therapies",
+    "runningMessage": "Running prediction...",
+    "runningButton": "Running...",
+    "submitButton": "Run Prediction",
+    "resultsTitle": "Prediction Results",
+    "predictionId": "Prediction ID",
+    "modelVersion": "Model Version",
+    "cancerType": "Cancer Type",
+    "therapyRecommendations": "Therapy Recommendations"
+  },
+  "details": {
+    "pageTitle": "Prediction Details",
+    "pageSubtitle": "View detailed prediction results",
+    "backToHistory": "Back to History",
+    "errors": {
+      "invalidId": "Invalid prediction ID",
+      "loadFailed": "Failed to load prediction details",
+      "generateFailed": "Failed to generate recommendations",
+      "generateTitle": "Error generating recommendations"
+    },
+    "metadataTitle": "Prediction Metadata",
+    "therapyResults": "Therapy Results",
+    "predictionId": "Prediction ID",
+    "patient": "Patient",
+    "cancerType": "Cancer Type",
+    "modelVersion": "Model Version",
+    "created": "Created",
+    "recommendationsTitle": "AI Recommendations",
+    "generating": "Generating...",
+    "generateButton": "Generate Recommendations",
+    "emptyRecommendationsTitle": "No recommendations yet",
+    "emptyRecommendationsMessage": "Click \"Generate Recommendations\" to receive AI-powered supportive guidance",
+    "sections": {
+      "nutrition": "Nutrition",
+      "lifestyle": "Lifestyle",
+      "monitoring": "Monitoring"
+    },
+    "disclaimerFallback": "Supportive guidance only - consult your clinician."
+  },
+  "history": {
+    "pageTitle": "Prediction History",
+    "pageSubtitle": "Review all predictions and their results",
+    "filterByTherapy": "Filter by Therapy",
+    "allTherapies": "All Therapies",
+    "emptyTitle": "No Predictions",
+    "emptyMessage": "No predictions match your filters.",
+    "errors": {
+      "loadFailed": "Failed to load prediction history"
+    },
+    "table": {
+      "id": "ID",
+      "date": "Date",
+      "patient": "Patient",
+      "therapy": "Therapy",
+      "therapies": "Therapies",
+      "topResult": "Top Result",
+      "responseProbability": "Response Probability",
+      "action": "Action",
+      "view": "View",
+      "notAvailable": "N/A"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "pageTitle": "Administration",
+  "pageSubtitle": "Admin-only user management",
+  "errors": {
+    "loadUsers": "Failed to load users",
+    "createDirector": "Failed to create director",
+    "createDoctor": "Failed to create doctor",
+    "updateStatus": "Failed to update user status"
+  },
+  "directorForm": {
+    "title": "Create Director Account",
+    "submit": "Create Director"
+  },
+  "doctorForm": {
+    "title": "Create Doctor Account",
+    "submit": "Create Doctor",
+    "assignDirector": "Assign Director (optional)",
+    "noDirectorAssignment": "No director assignment"
+  },
+  "fields": {
+    "email": "Email",
+    "username": "Username",
+    "fullName": "Full Name",
+    "temporaryPassword": "Temporary Password",
+    "passwordHelper": "Minimum 8 characters"
+  },
+  "users": {
+    "title": "Users",
+    "filterByRole": "Filter by Role",
+    "filterByStatus": "Filter by Status",
+    "applyFilters": "Apply Filters",
+    "reset": "Reset"
+  },
+  "roles": {
+    "doctor": "Doctor",
+    "director": "Director",
+    "admin": "Admin"
+  },
+  "systemRoles": {
+    "admin": "Admin",
+    "none": "None"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "actions": {
+    "activate": "Activate",
+    "deactivate": "Deactivate"
+  },
+  "table": {
+    "id": "ID",
+    "email": "Email",
+    "username": "Username",
+    "userRole": "User Role",
+    "systemRoles": "System Roles",
+    "status": "Status",
+    "action": "Action"
+  },
+  "creating": "Creating..."
+}

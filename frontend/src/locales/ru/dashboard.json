@@ -1,0 +1,62 @@
+{
+  "doctor": {
+    "title": "Панель врача",
+    "subtitle": "Обзор вашей клинической активности и прогнозов",
+    "stats": {
+      "myPatients": "Мои пациенты",
+      "predictionsMade": "Сделано прогнозов",
+      "thisWeek": "На этой неделе"
+    },
+    "charts": {
+      "patientsByCancerType": "Пациенты по типу рака",
+      "predictions": "Прогнозы",
+      "patientDistribution": "Распределение пациентов",
+      "predictionsOverTime": "Прогнозы по времени"
+    },
+    "recentPredictions": "Последние прогнозы",
+    "emptyRecentPredictions": "Пока нет прогнозов. Создайте пациента и запустите прогноз, чтобы увидеть результаты здесь.",
+    "errors": {
+      "loadFailed": "Не удалось загрузить панель врача"
+    }
+  },
+  "director": {
+    "title": "Панель директора",
+    "subtitle": "Обзор эффективности команды и клинической активности",
+    "stats": {
+      "totalDoctors": "Всего врачей",
+      "totalPatients": "Всего пациентов",
+      "totalPredictions": "Всего прогнозов"
+    },
+    "charts": {
+      "patientsByCancerType": "Пациенты по типу рака",
+      "predictionsMade": "Сделано прогнозов",
+      "predictions": "Прогнозы",
+      "patientDistribution": "Распределение пациентов",
+      "predictionsByDoctor": "Прогнозы по врачам",
+      "predictionsOverTime": "Прогнозы по времени"
+    },
+    "activitySummary": "Сводка активности врачей",
+    "emptyDoctors": "В вашей команде пока нет врачей. Перейдите в управление врачами, чтобы создать первую учетную запись врача.",
+    "errors": {
+      "loadFailed": "Не удалось загрузить панель директора"
+    }
+  },
+  "table": {
+    "patient": "Пациент",
+    "therapy": "Терапия",
+    "status": "Статус",
+    "response": "Ответ",
+    "date": "Дата",
+    "doctorName": "Имя врача",
+    "patients": "Пациенты",
+    "predictions": "Прогнозы",
+    "joined": "Присоединился",
+    "notAvailable": "Н/Д"
+  },
+  "status": {
+    "done": "Завершено",
+    "running": "Выполняется",
+    "failed": "Ошибка",
+    "unknown": "Неизвестно"
+  }
+}

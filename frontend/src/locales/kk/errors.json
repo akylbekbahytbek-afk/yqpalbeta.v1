@@ -1,0 +1,12 @@
+{
+  "genericTitle": "Қате",
+  "genericMessage": "Қате орын алды",
+  "requestFailed": "Сұрау сәтсіз аяқталды",
+  "forbiddenTitle": "403 - Қол жеткізуге тыйым салынған",
+  "forbiddenMessage": "Құқықтар жеткіліксіз",
+  "status": "Мәртебе",
+  "requestId": "Request ID",
+  "notFoundTitle": "404 - Бет табылмады",
+  "notFoundMessage": "Кешіріңіз, сіз іздеген бет жоқ.",
+  "returnToDashboard": "Панельге оралу"
+}

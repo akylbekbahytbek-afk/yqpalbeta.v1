@@ -1,0 +1,61 @@
+{
+  "pageTitle": "Администрирование",
+  "pageSubtitle": "Управление пользователями только для администраторов",
+  "errors": {
+    "loadUsers": "Не удалось загрузить пользователей",
+    "createDirector": "Не удалось создать директора",
+    "createDoctor": "Не удалось создать врача",
+    "updateStatus": "Не удалось обновить статус пользователя"
+  },
+  "directorForm": {
+    "title": "Создать учетную запись директора",
+    "submit": "Создать директора"
+  },
+  "doctorForm": {
+    "title": "Создать учетную запись врача",
+    "submit": "Создать врача",
+    "assignDirector": "Назначить директора (необязательно)",
+    "noDirectorAssignment": "Без назначения директора"
+  },
+  "fields": {
+    "email": "Email",
+    "username": "Имя пользователя",
+    "fullName": "Полное имя",
+    "temporaryPassword": "Временный пароль",
+    "passwordHelper": "Минимум 8 символов"
+  },
+  "users": {
+    "title": "Пользователи",
+    "filterByRole": "Фильтр по роли",
+    "filterByStatus": "Фильтр по статусу",
+    "applyFilters": "Применить фильтры",
+    "reset": "Сбросить"
+  },
+  "roles": {
+    "doctor": "Врач",
+    "director": "Директор",
+    "admin": "Админ"
+  },
+  "systemRoles": {
+    "admin": "Админ",
+    "none": "Нет"
+  },
+  "status": {
+    "active": "Активен",
+    "inactive": "Неактивен"
+  },
+  "actions": {
+    "activate": "Активировать",
+    "deactivate": "Деактивировать"
+  },
+  "table": {
+    "id": "ID",
+    "email": "Email",
+    "username": "Имя пользователя",
+    "userRole": "Роль пользователя",
+    "systemRoles": "Системные роли",
+    "status": "Статус",
+    "action": "Действие"
+  },
+  "creating": "Создание..."
+}

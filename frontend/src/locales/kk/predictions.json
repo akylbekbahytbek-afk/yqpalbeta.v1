@@ -1,0 +1,79 @@
+{
+  "run": {
+    "pageTitle": "Болжамдарды іске қосу",
+    "pageSubtitle": "Пациентті таңдап, болжамдар жасаңыз",
+    "viewHistory": "Тарихты көру",
+    "errors": {
+      "loadFailed": "Болжамдар бетін жүктеу мүмкін болмады",
+      "predictionFailed": "Болжам жасау сәтсіз аяқталды"
+    },
+    "validation": {
+      "selectPatient": "Пациентті таңдаңыз"
+    },
+    "emptyPatients": "Болжамдарды іске қоспас бұрын алдымен пациент профилін құрыңыз.",
+    "setupTitle": "Болжамды баптау",
+    "selectPatient": "Пациентті таңдау",
+    "patientOption": "Пациент #{{id}} | {{cancerType}} | Жасы {{age}} | Сатысы {{stage}}",
+    "availableTherapies": "Қолжетімді терапиялар",
+    "runningMessage": "Болжам орындалуда...",
+    "runningButton": "Орындалуда...",
+    "submitButton": "Болжамды іске қосу",
+    "resultsTitle": "Болжам нәтижелері",
+    "predictionId": "Болжам ID",
+    "modelVersion": "Модель нұсқасы",
+    "cancerType": "Қатерлі ісік түрі",
+    "therapyRecommendations": "Терапия ұсыныстары"
+  },
+  "details": {
+    "pageTitle": "Болжам мәліметтері",
+    "pageSubtitle": "Болжамның толық нәтижелерін көру",
+    "backToHistory": "Тарихқа оралу",
+    "errors": {
+      "invalidId": "Болжам ID қате",
+      "loadFailed": "Болжам мәліметтерін жүктеу мүмкін болмады",
+      "generateFailed": "Ұсыныстарды жасау мүмкін болмады",
+      "generateTitle": "Ұсыныстарды жасау қатесі"
+    },
+    "metadataTitle": "Болжам метадеректері",
+    "therapyResults": "Терапия нәтижелері",
+    "predictionId": "Болжам ID",
+    "patient": "Пациент",
+    "cancerType": "Қатерлі ісік түрі",
+    "modelVersion": "Модель нұсқасы",
+    "created": "Құрылды",
+    "recommendationsTitle": "AI ұсыныстары",
+    "generating": "Жасалуда...",
+    "generateButton": "Ұсыныстарды жасау",
+    "emptyRecommendationsTitle": "Әзірге ұсыныстар жоқ",
+    "emptyRecommendationsMessage": "AI негізіндегі қолдаушы нұсқаулық алу үшін «Ұсыныстарды жасау» түймесін басыңыз",
+    "sections": {
+      "nutrition": "Тамақтану",
+      "lifestyle": "Өмір салты",
+      "monitoring": "Бақылау"
+    },
+    "disclaimerFallback": "Тек қолдаушы нұсқаулық - дәрігеріңізбен кеңесіңіз."
+  },
+  "history": {
+    "pageTitle": "Болжамдар тарихы",
+    "pageSubtitle": "Барлық болжамдар мен олардың нәтижелерін шолыңыз",
+    "filterByTherapy": "Терапия бойынша сүзгі",
+    "allTherapies": "Барлық терапиялар",
+    "emptyTitle": "Болжамдар жоқ",
+    "emptyMessage": "Сүзгілеріңізге сәйкес болжамдар табылмады.",
+    "errors": {
+      "loadFailed": "Болжамдар тарихын жүктеу мүмкін болмады"
+    },
+    "table": {
+      "id": "ID",
+      "date": "Күні",
+      "patient": "Пациент",
+      "therapy": "Терапия",
+      "therapies": "Терапиялар",
+      "topResult": "Үздік нәтиже",
+      "responseProbability": "Жауап беру ықтималдығы",
+      "action": "Әрекет",
+      "view": "Ашу",
+      "notAvailable": "Жоқ"
+    }
+  }
+}
